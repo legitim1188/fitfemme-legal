@@ -130,8 +130,8 @@
       • <strong>PostHog</strong> — Produkt-Analytics, nur mit Einwilligung; Nutzungsereignisse; Region EU<br>
       • <strong>RevenueCat</strong> — Verwaltung des Abo-Status; Konto-Kennung, Produkt, Kaufstatus; USA<br>
       • <strong>Expo (650 Industries, Inc.)</strong> — Weiterleitung von Benachrichtigungen, nur wenn du
-      sie aktivierst; Push-Token und Nachrichtentext (bei der täglichen Empfehlung eine Kurzfassung,
-      die deine Zyklusphase nennen kann); USA
+      sie aktivierst; Push-Token und ein neutraler Nachrichtentext ohne
+      Gesundheitsangaben; USA
     </p>
     <!-- PRÜFEN: Für alle sieben Anbieter liegt ein unterzeichneter bzw. akzeptierter AVV/DPA vor. -->
     <p>Apple bzw. Google verarbeiten Käufe und stellen Benachrichtigungen als eigenständig
@@ -143,11 +143,10 @@
     <p>RevenueCat und Expo verarbeiten Daten (auch) in den USA. Soweit der jeweilige Anbieter unter
       dem EU-US Data Privacy Framework zertifiziert ist, stützen wir die Übermittlung auf den
       Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO), im Übrigen auf die
-      Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO). An RevenueCat übermitteln
-      wir keine Gesundheitsdaten. Über Expo läuft nur der Text von Benachrichtigungen, die du
-      aktiviert hast; bei der täglichen Empfehlung kann er deine Zyklusphase nennen. Deine übrigen
-      Gesundheitsdaten und die KI-Verarbeitung bleiben in der EU.</p>
-    <!-- PRÜFEN: Push-Text der Tagesempfehlung enthält Gesundheitsbezug und geht über Expo/Apple (USA) - besser generischen Text senden (Code-Änderung in daily-recommendation-push), dann Satz anpassen. DPF-Status von RevenueCat und 650 Industries unter dataprivacyframework.gov/list; SCC sind Teil der DPAs. -->
+      Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO). An diese Anbieter
+      übermitteln wir keine Gesundheitsdaten. Deine Gesundheitsdaten und die KI-Verarbeitung bleiben
+      in der EU.</p>
+    <!-- PRÜFEN: DPF-Status von RevenueCat und 650 Industries unter dataprivacyframework.gov/list; SCC sind Teil der DPAs. -->
   </section>
 
   <section>
@@ -182,7 +181,7 @@
       Kundendaten<br>
       • Website-Anfragen: bis zur Erledigung, sofern keine gesetzliche Aufbewahrungspflicht besteht
     </p>
-    <!-- PRÜFEN: Sentry-Retention im Dashboard = 90 Tage? Löschung bei PostHog und RevenueCat ist bei Kontolöschung noch NICHT automatisiert (delete-account) - vor Veröffentlichung umsetzen oder manuell sicherstellen. -->
+    <!-- PRÜFEN: Sentry-Retention im Dashboard = 90 Tage? Automatische Löschung bei PostHog/RevenueCat greift erst, wenn die Secrets POSTHOG_PERSONAL_API_KEY, POSTHOG_PROJECT_ID und REVENUECAT_SECRET_API_KEY in Supabase gesetzt sind. -->
     <p>Widerrufst du die Einwilligung in die Verarbeitung deiner Gesundheitsdaten, sperrt das den
       Zugriff auf die App-Funktionen, bis du erneut einwilligst; bereits gespeicherte Einträge löschen
       wir dadurch nicht automatisch. Löschst du dein Konto im Profil, werden alle zugehörigen Daten
