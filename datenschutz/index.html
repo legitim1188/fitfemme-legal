@@ -11,7 +11,7 @@
   <a class="wordmark" href="/">Fit<em>Femme</em></a>
   <div class="nav"><a href="/impressum">Impressum</a><a href="/nutzungsbedingungen">Nutzungsbedingungen</a></div>
   <h1>Datenschutzerklärung</h1>
-  <p class="stand">Stand: 5. Dezember 2026</p>
+  <p class="stand">Stand: 6. Dezember 2026</p>
 
   <section>
     <h2>Verantwortlicher</h2>
@@ -100,7 +100,7 @@
       verarbeitet. Amazon Bedrock speichert die Inhalte der Anfragen und Antworten nicht und nutzt sie
       nicht zum Training von KI-Modellen; der Modellanbieter Anthropic erhält keinen Zugriff darauf.
       Unser Gateway speichert keine Inhalte der Anfragen.</p>
-    <!-- PRÜFEN: (1) Bifrost-Request-/Response-Logging ist deaktiviert bzw. speichert keine Inhalte. (2) Bedrock Model Invocation Logging ist im AWS-Konto aus. (3) AVV/DPA mit AWS abgeschlossen. -->
+    <!-- PRÜFEN: Bedrock Model Invocation Logging im AWS-Konto aus (eu-central-1). -->
     <p>Die erstellten Empfehlungen speichern wir in deinem Konto, bis du es löschst. Die Empfehlungen
       sind eine Personalisierung (Profiling); eine automatisierte Entscheidung mit rechtlicher oder
       ähnlich erheblicher Wirkung (Art. 22 DSGVO) findet nicht statt. Widerrufst du deine Einwilligung
@@ -125,8 +125,7 @@
       • <strong>Supabase</strong> — Datenbank, Anmeldung, Dateispeicher; alle App-Daten; Region EU<br>
       • <strong>Amazon Web Services (Amazon Bedrock)</strong> — KI-Modell für Empfehlungen; Daten wie
       im Abschnitt „KI-gestützte Empfehlungen“; Region EU<br>
-      • <strong>Hetzner Online GmbH</strong> — Betrieb unseres KI-Gateways und Versand der Bestätigungs-
-      und Passwort-E-Mails; Rechenzentrum Deutschland<br>
+      • <strong>Hetzner Online GmbH</strong> — Betrieb unseres KI-Gateways, Hosting der Website fit-femme.eu und Versand der Bestätigungs- und Passwort-E-Mails; Rechenzentrum Deutschland<br>
       • <strong>Sentry</strong> — Absturzberichte; technische Fehlerdaten; EU-Datenresidenz<br>
       • <strong>PostHog</strong> — Produkt-Analytics, nur mit Einwilligung; Nutzungsereignisse; Region EU<br>
       • <strong>RevenueCat</strong> — Verwaltung des Abo-Status; Konto-Kennung, Produkt, Kaufstatus; USA<br>
@@ -134,20 +133,15 @@
       sie aktivierst; Push-Token und ein neutraler Nachrichtentext ohne
       Gesundheitsangaben; USA
     </p>
-    <!-- PRÜFEN: Für alle sieben Anbieter liegt ein unterzeichneter bzw. akzeptierter AVV/DPA vor. -->
     <p>Apple bzw. Google verarbeiten Käufe und stellen Benachrichtigungen als eigenständig
       Verantwortliche zu; es gelten deren Datenschutzhinweise.</p>
   </section>
 
   <section>
     <h2>Datenübermittlung in Drittländer</h2>
-    <p>RevenueCat und Expo verarbeiten Daten (auch) in den USA. Soweit der jeweilige Anbieter unter
-      dem EU-US Data Privacy Framework zertifiziert ist, stützen wir die Übermittlung auf den
-      Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO), im Übrigen auf die
-      Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO). An diese Anbieter
+    <p>RevenueCat und Expo verarbeiten Daten (auch) in den USA. Für Expo (650 Industries, Inc.) stützen wir die Übermittlung auf den Angemessenheitsbeschluss zum EU-US Data Privacy Framework (Art. 45 DSGVO), für RevenueCat auf die Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO), die Teil des Auftragsverarbeitungsvertrags sind. An diese Anbieter
       übermitteln wir keine Gesundheitsdaten. Deine Gesundheitsdaten und die KI-Verarbeitung bleiben
       in der EU.</p>
-    <!-- PRÜFEN: DPF-Status von RevenueCat und 650 Industries unter dataprivacyframework.gov/list; SCC sind Teil der DPAs. -->
   </section>
 
   <section>
@@ -155,13 +149,13 @@
     <p>Wenn du fit-femme.eu oder legal.fit-femme.eu aufrufst, verarbeitet der jeweilige
       Hosting-Anbieter technisch notwendige Daten (IP-Adresse, Zeitpunkt, aufgerufene Seite,
       Browser-Angaben) in Server-Logfiles, um die Seiten auszuliefern und vor Missbrauch zu schützen
-      (Art. 6 Abs. 1 lit. f DSGVO). legal.fit-femme.eu wird über GitHub Pages (GitHub, Inc., USA)
+      (Art. 6 Abs. 1 lit. f DSGVO). fit-femme.eu wird bei der Hetzner Online GmbH in Deutschland gehostet. legal.fit-femme.eu wird über GitHub Pages (GitHub, Inc., USA)
       bereitgestellt; GitHub ist nach dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO).</p>
     <p>Unsere Websites setzen keine Cookies, nutzen kein Tracking und laden Schriftarten von unserem
       eigenen Server, nicht von Drittanbietern. Schreibst du uns über das Kontaktformular auf
       fit-femme.eu oder per E-Mail, verarbeiten wir Name, E-Mail-Adresse, Betreff und Nachricht, um
       deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO).</p>
-    <!-- PRÜFEN: Hosting-Anbieter von fit-femme.eu ergänzen (AVV) und dessen Log-Speicherdauer. -->
+    <!-- PRÜFEN: Log-Speicherdauer des Hetzner-Webhostings (konsoleH). -->
   </section>
 
   <section>
@@ -175,14 +169,13 @@
       gelöscht<br>
       • Kosten- und Betriebsprotokolle zu KI-Aufrufen: bis zur Kontolöschung<br>
       • Push-Token: bis du Benachrichtigungen deaktivierst oder dein Konto löschst<br>
-      • Absturzberichte (Sentry): 90 Tage<br>
+      • Absturzberichte (Sentry): 30 Tage<br>
       • Analytics-Ereignisse (PostHog): bis zum Widerruf deiner Einwilligung oder bis zur
       Kontolöschung; danach löschen wir die deiner Konto-Kennung zugeordneten Ereignisse<br>
       • Abo-Daten bei RevenueCat: solange dein Konto besteht; danach löschen wir die zugehörigen
       Kundendaten<br>
       • Website-Anfragen: bis zur Erledigung, sofern keine gesetzliche Aufbewahrungspflicht besteht
     </p>
-    <!-- PRÜFEN: Sentry-Retention im Dashboard = 90 Tage? -->
     <p>Widerrufst du die Einwilligung in die Verarbeitung deiner Gesundheitsdaten, sperrt das den
       Zugriff auf die App-Funktionen, bis du erneut einwilligst; bereits gespeicherte Einträge löschen
       wir dadurch nicht automatisch. Löschst du dein Konto im Profil, werden alle zugehörigen Daten
